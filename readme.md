@@ -1,0 +1,1 @@
+This folder does not have assets folder due to github only accepting 99 files. Please download the assets folder from the 2_STATIC_RESUME_WEBSITE
